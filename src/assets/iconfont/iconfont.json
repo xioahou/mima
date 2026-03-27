@@ -1,0 +1,16 @@
+{
+  "id": "5114786",
+  "name": "mima",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "46586098",
+      "name": "back",
+      "font_class": "back",
+      "unicode": "e608",
+      "unicode_decimal": 58888
+    }
+  ]
+}
